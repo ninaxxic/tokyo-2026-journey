@@ -63,6 +63,9 @@ export function ShoppingList({ shareUid }: ShoppingListProps) {
       })) as ShoppingItem[];
       setItems(itemsData);
       setLoading(false);
+    }, (error) => {
+      console.error("Firestore error:", error);
+      setLoading(false);
     });
 
     return () => unsubscribe();

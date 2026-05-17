@@ -1,0 +1,29 @@
+{
+  "entities": {
+    "ShoppingItem": {
+      "title": "Shopping Item",
+      "description": "An item the user wants to buy or has recorded",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "category": { 
+          "type": "string",
+          "enum": ["Mont-bell", "Oakley", "超市", "彩妝", "LUMINE EST", "Other"]
+        },
+        "description": { "type": "string" },
+        "price": { "type": "string" },
+        "userId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "category", "userId", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/shoppingItems/{itemId}": {
+      "schema": "ShoppingItem",
+      "description": "User's shopping record items"
+    }
+  }
+}

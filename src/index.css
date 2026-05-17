@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Bebas+Neue&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Bebas Neue", sans-serif;
+  --font-sans: "Clash Display", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-pale-canvas: #fff8f6;
+  --color-deep-forest: #00522d;
+  --color-foudre-pink: #db3c8a;
+  --color-ash-whisper: #fce5df;
+  --color-bubblegum-blush: #f29ebd;
+  --color-slate-tint: #d1cfe4;
+  --color-midnight-ink: #000000;
+
+  --radius-lg: 10px;
+  --radius-2xl: 20px;
+  --radius-3xl: 25px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-pale-canvas text-deep-forest font-sans selection:bg-foudre-pink selection:text-pale-canvas;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-4 bg-bubblegum-blush text-pale-canvas font-sans font-bold text-sm uppercase tracking-widest transition-all hover:bg-foudre-pink rounded-[10px];
+  }
+
+  .btn-circle {
+    @apply inline-flex items-center justify-center w-12 h-12 rounded-full border border-deep-forest/10 bg-pale-canvas text-deep-forest transition-all hover:bg-foudre-pink hover:text-pale-canvas;
+  }
+
+  .itinerary-table {
+    @apply w-full border-collapse bg-white rounded-[20px] shadow-sm overflow-hidden border border-deep-forest/5;
+  }
+
+  .itinerary-table th {
+    @apply bg-deep-forest text-pale-canvas p-4 md:p-6 text-left font-sans font-bold text-[10px] md:text-xs uppercase tracking-[0.2em];
+  }
+
+  .itinerary-table td {
+    @apply p-4 md:p-6 border-b border-pale-canvas text-sm md:text-base align-middle;
+  }
+
+  .itinerary-table tr:last-child td {
+    @apply border-b-0;
+  }
+
+  .itinerary-table tr:hover {
+    @apply bg-ash-whisper/30;
+  }
+
+  .badge-pink {
+    @apply inline-block px-3 py-1 bg-foudre-pink text-pale-canvas font-sans font-bold text-[10px] uppercase tracking-wider rounded-[10px];
+  }
+
+  .display-heading {
+    @apply font-serif font-black uppercase leading-[1.1] tracking-tight;
+  }
+}
+

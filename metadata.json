@@ -1,0 +1,6 @@
+{
+  "name": "Tokyo Scrapbook Journey",
+  "description": "A Japanese scrapbook-style travel itinerary and shopping list app",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
